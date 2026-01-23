@@ -1,4 +1,4 @@
-#📷 Computer Vision – Class Codes & Experiments
+📷 #Computer Vision – Class Codes & Experiments
 
 This repository contains Computer Vision programs and experiments taught in class, implemented in Python using OpenCV, NumPy, and Matplotlib.
 The goal of this repo is to document learning progress, revise concepts, and build a strong foundation in image processing.
